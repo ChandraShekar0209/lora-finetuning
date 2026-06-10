@@ -1,0 +1,12 @@
+{
+  "train_loss": 4.3834,
+  "train_runtime_seconds": 10.2,
+  "train_samples": 16,
+  "eval_samples": 4,
+  "epochs": 3,
+  "lora_r": 8,
+  "lora_alpha": 32,
+  "trainable_params_pct": "< 1%",
+  "base_model": "gpt2",
+  "quantization": "none (CPU \u2014 QLoRA requires GPU)"
+}

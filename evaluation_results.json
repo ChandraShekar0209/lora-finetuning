@@ -1,0 +1,14 @@
+{
+  "base_model": {
+    "rouge1": 0.1337,
+    "rouge2": 0.0385,
+    "rougeL": 0.1337,
+    "avg_perplexity": 173.24
+  },
+  "lora_model": {
+    "rouge1": 0.1372,
+    "rouge2": 0.0335,
+    "rougeL": 0.1311,
+    "avg_perplexity": 169.48
+  }
+}
